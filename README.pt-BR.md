@@ -7,7 +7,7 @@ um correspondendo a uma realidade de dados diferente do trabalho de segurança:
 **detecção não supervisionada de intrusão** quando não existem rótulos de
 ataque, **classificação supervisionada de phishing** quando existem, e
 **forense de fluxos em larga escala** quando a pergunta não é "treine um
-modelo", e sim "encontre o atacante em 105 milhões de linhas". Todos os
+modelo", e sim "encontre o atacante em 105,7 milhões de linhas". Todos os
 números abaixo vêm de células executadas dos notebooks versionados neste
 repositório.
 
@@ -17,7 +17,7 @@ repositório.
 |---|---|---|---|
 | [01 — Detecção de intrusão](01-intrusion-detection/) | CICIDS2017, 2,83M fluxos | Isolation Forest treinado só em tráfego benigno | Precisão 0,79 com 2,6% de FPR após ajuste de threshold |
 | [02 — Detecção de phishing](02-phishing-detection/) | UCI Phishing Websites, 11.055 sites | Regressão logística vs. árvore de decisão vs. random forest | RF: acurácia 0,967, F1 0,971 |
-| [03 — Forense de rede](03-network-forensics/) | ~105M registros de fluxo | Agregações pandas guiadas por hipótese | Host exfiltrador e porta de canal encoberto identificados |
+| [03 — Forense de rede](03-network-forensics/) | 105,7M registros de fluxo | Agregações pandas guiadas por hipótese | Host exfiltrador e porta de canal encoberto identificados |
 
 ## 01 — Detecção não supervisionada de intrusão
 
@@ -92,7 +92,7 @@ experimentos, não upgrades.
 bytes) de uma rede corporativa sob ataque, identificar quem está exfiltrando
 dados e por qual canal.
 
-**Dados.** ~105,7M registros de fluxo do desafio de análise de rede
+**Dados.** 105,7M registros de fluxo do desafio de análise de rede
 "Wildcard 400" do Trend Micro CTF 2019 (espelhado
 [neste notebook do Kaggle](https://www.kaggle.com/code/hawkcurry/data-analysis-for-network-security-101-questions)).
 O CSV de ~5 GB não é redistribuído; o notebook preserva os outputs da execução

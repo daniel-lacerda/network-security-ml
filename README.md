@@ -6,7 +6,7 @@ Three case studies in detecting network threats with machine learning, each
 matching a different data reality of security work: **unsupervised intrusion
 detection** when attack labels do not exist, **supervised phishing
 classification** when they do, and **large-scale flow forensics** when the
-question is not "train a model" but "find the attacker in 105 million rows".
+question is not "train a model" but "find the attacker in 105.7 million rows".
 Every number below comes from executed notebook cells committed in this
 repository.
 
@@ -16,7 +16,7 @@ repository.
 |---|---|---|---|
 | [01 — Intrusion detection](01-intrusion-detection/) | CICIDS2017, 2.83M flows | Isolation Forest trained on benign traffic only | Precision 0.79 at 2.6% FPR after threshold tuning |
 | [02 — Phishing detection](02-phishing-detection/) | UCI Phishing Websites, 11,055 sites | Logistic regression vs. decision tree vs. random forest | RF: 0.967 accuracy, 0.971 F1 |
-| [03 — Network forensics](03-network-forensics/) | ~105M flow records | Hypothesis-driven pandas aggregation | Exfiltrating host and covert-channel port identified |
+| [03 — Network forensics](03-network-forensics/) | 105.7M flow records | Hypothesis-driven pandas aggregation | Exfiltrating host and covert-channel port identified |
 
 ## 01 — Unsupervised intrusion detection
 
@@ -87,7 +87,7 @@ Hyperparameter changes are experiments, not upgrades.
 an enterprise network under attack, identify who is exfiltrating data and
 through what channel.
 
-**Data.** ~105.7M flow records from the Trend Micro CTF 2019 "Wildcard 400"
+**Data.** 105.7M flow records from the Trend Micro CTF 2019 "Wildcard 400"
 network analysis challenge (mirrored in [this Kaggle notebook](https://www.kaggle.com/code/hawkcurry/data-analysis-for-network-security-101-questions)).
 The ~5 GB CSV is not redistributed; the notebook preserves its original
 execution outputs. Analysis is plain pandas — at this size the dataset still
